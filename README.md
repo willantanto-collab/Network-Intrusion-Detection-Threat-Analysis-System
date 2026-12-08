@@ -16,8 +16,8 @@ Implementation: C, Python
 Development Environment: Linux
 Packet Analysis: Libpcap, Scapy, Wireshark
 
-Project Direction
+Project Direction:
 NetSentry focuses on network security, intrusion detection, and threat analysis, with future development possibilities in AI-based threat detection and industrial network security.
 
-Project Status
+Project Status:
 Currently in development.
